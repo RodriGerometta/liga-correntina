@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "fecha": 1,
+    "local": "camba-cua",
+    "visitante": "river",
+    "golesLocal": 2,
+    "golesVisitante": 1
+  },
+  {
+    "id": 2,
+    "fecha": 1,
+    "local": "mandiyu",
+    "visitante": "boca",
+    "golesLocal": 1,
+    "golesVisitante": 1
+  },
+  {
+    "id": 3,
+    "fecha": 1,
+    "local": "boca-unidos",
+    "visitante": "alvear",
+    "golesLocal": 3,
+    "golesVisitante": 0
+  },
+  {
+    "id": 4,
+    "fecha": 1,
+    "local": "curupay",
+    "visitante": "sportivo",
+    "golesLocal": 0,
+    "golesVisitante": 2
+  },
+  {
+    "id": 5,
+    "fecha": 2,
+    "local": "river",
+    "visitante": "mandiyu",
+    "golesLocal": 0,
+    "golesVisitante": 1
+  },
+  {
+    "id": 6,
+    "fecha": 2,
+    "local": "boca",
+    "visitante": "camba-cua",
+    "golesLocal": 2,
+    "golesVisitante": 2
+  },
+  {
+    "id": 7,
+    "fecha": 2,
+    "local": "alvear",
+    "visitante": "curupay",
+    "golesLocal": 1,
+    "golesVisitante": 0
+  },
+  {
+    "id": 8,
+    "fecha": 2,
+    "local": "sportivo",
+    "visitante": "boca-unidos",
+    "golesLocal": 1,
+    "golesVisitante": 1
+  },
+  {
+    "id": 9,
+    "fecha": 3,
+    "local": "camba-cua",
+    "visitante": "mandiyu",
+    "golesLocal": null,
+    "golesVisitante": null
+  },
+  {
+    "id": 10,
+    "fecha": 3,
+    "local": "boca-unidos",
+    "visitante": "river",
+    "golesLocal": null,
+    "golesVisitante": null
+  },
+  {
+    "id": 11,
+    "fecha": 3,
+    "local": "boca",
+    "visitante": "alvear",
+    "golesLocal": null,
+    "golesVisitante": null
+  },
+  {
+    "id": 12,
+    "fecha": 3,
+    "local": "sportivo",
+    "visitante": "curupay",
+    "golesLocal": null,
+    "golesVisitante": null
+  }
+]

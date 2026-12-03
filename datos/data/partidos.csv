@@ -1,0 +1,13 @@
+fecha,local,visitante,goles_local,goles_visitante
+1,camba-cua,river,2,1
+1,mandiyu,boca,1,1
+1,boca-unidos,alvear,3,0
+1,curupay,sportivo,0,2
+2,river,mandiyu,0,1
+2,boca,camba-cua,2,2
+2,alvear,curupay,1,0
+2,sportivo,boca-unidos,1,1
+3,camba-cua,mandiyu,,
+3,boca-unidos,river,,
+3,boca,alvear,,
+3,sportivo,curupay,,

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "camba-cua",
+    "nombre": "Camba Cuá FC"
+  },
+  {
+    "id": "mandiyu",
+    "nombre": "Deportivo Mandiyú"
+  },
+  {
+    "id": "boca-unidos",
+    "nombre": "Boca Unidos"
+  },
+  {
+    "id": "alvear",
+    "nombre": "Alvear"
+  },
+  {
+    "id": "curupay",
+    "nombre": "Curupay"
+  },
+  {
+    "id": "sportivo",
+    "nombre": "Sportivo"
+  },
+  {
+    "id": "river",
+    "nombre": "River Plate"
+  },
+  {
+    "id": "boca",
+    "nombre": "Boca Juniors"
+  }
+]
