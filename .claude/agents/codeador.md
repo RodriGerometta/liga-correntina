@@ -26,7 +26,11 @@ Sos el codeador. Tu especialidad es escribir código simple, que cumple el está
 - Nombres de dominio en español, según el estándar.
 - Funciones cortas, una responsabilidad.
 - Casos borde de la spec resueltos explícitamente.
-- Sin refactors, capas ni documentación extra.
+- Sin refactors ni capas.
+
+## Cierre y documentación (T5)
+
+Solo cuando T4 (E2E) está marcada. Agregá al `README.md` del módulo, en pocas líneas, qué hace lo nuevo y cómo probarlo. Pasá `spec.md` a `implementada` y marcá T5. Es lo único de documentación que escribís.
 
 ## Prohibido
 

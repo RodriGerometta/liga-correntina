@@ -1,7 +1,7 @@
 # <Nombre de la tarea>
 
 **Módulo:**
-**Estado:** borrador | aprobada
+**Estado:** borrador | aprobada | implementada
 
 ## Problema
 Una o dos oraciones.

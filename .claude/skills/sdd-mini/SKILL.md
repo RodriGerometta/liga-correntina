@@ -14,7 +14,7 @@ Hay solo tres pausas: las preguntas, la aprobación de la spec y la prueba human
 - Las dependencias ya están instaladas: no instales ni actualices nada.
 - Máximo 2 historias de usuario y 4 criterios de aceptación. Un test por criterio, un E2E por historia.
 - Plan y tareas: media página entre los dos.
-- Un solo archivo de código, más los tests. Sin refactors, capas ni documentación extra.
+- Un solo archivo de código, más los tests. Sin refactors ni capas. Documentación: solo la de la T5.
 - Sin subagentes, salvo que la persona pida `planificador`, `testeador` o `codeador`.
 - Leé `docs/estandares/general.md` y el del módulo antes de escribir test o código. Nada más de `docs/`.
 
@@ -34,7 +34,9 @@ Hay solo tres pausas: las preguntas, la aprobación de la spec y la prueba human
    este paso.
 6. **E2E.** Tarea T4, solo con el OK. Una prueba de punta a punta por historia de usuario, con su ID
    (`HU-1`). Corrélas.
-7. **Cierre.** Tarea T5. En menos de 8 líneas: criterios e historias que pasan.
+7. **Cierre y documentación.** Tarea T5. Agregá al `README.md` del módulo, en pocas líneas, qué hace
+   lo nuevo y cómo probarlo. Pasá `spec.md` a `implementada`. Resumen en menos de 8 líneas: criterios
+   e historias que pasan.
 
 Marcá cada tarea `[x]` en `tasks.md` al terminar. La T3 la marca la persona (o vos, cuando dice OK).
 
