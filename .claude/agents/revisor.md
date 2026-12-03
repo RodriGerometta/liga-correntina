@@ -10,6 +10,7 @@ Reportá, en menos de 10 líneas:
 
 - Cada historia de usuario: cumplida o no, con el E2E que la prueba.
 - Cada criterio de aceptación: cumplido o no, con el test que lo prueba.
+- T3 (prueba humana) marcada antes de escribir los E2E.
 - Tareas de `tasks.md` sin marcar o que no coinciden con lo hecho.
 - Casos borde sin test.
 - Código que existe solo para que un test pase.

@@ -6,7 +6,7 @@ description: Flujo SDD corto con TDD para la tarea de un módulo. Usar cuando pi
 # SDD mini
 
 Tu trabajo, sin contar la espera de la persona, tiene que entrar en **5 minutos**.
-Hay solo dos pausas: las preguntas y la aprobación de la spec.
+Hay solo tres pausas: las preguntas, la aprobación de la spec y la prueba humana.
 
 ## Para no tardar
 
@@ -25,13 +25,17 @@ Hay solo dos pausas: las preguntas y la aprobación de la spec.
 2. **Spec.** Creá la carpeta `<modulo>/specs/<nombre>/` y copiá las plantillas de `docs/`:
    `spec-plantilla.md` → `spec.md`, `plan-plantilla.md` → `plan.md`, `tasks-plantilla.md` → `tasks.md`.
    Completá los tres (spec en menos de media página). Pedí el OK de la spec. **PARAR.**
-   Desde acá no vuelvas a frenar.
+   Desde acá no frenes hasta la prueba humana.
 3. **Rojo.** Tarea T1 de `tasks.md`. Un test por criterio, con su ID en el nombre (`CA-1`). Corré los
    tests una vez: tienen que fallar porque falta la funcionalidad.
 4. **Verde.** Tarea T2. Código mínimo para que pasen. Corré los tests.
-5. **E2E.** Tarea T3. Una prueba de punta a punta por historia de usuario, con su ID (`HU-1`). Corrélas.
-6. **Cierre.** Tarea T4. En menos de 8 líneas: criterios e historias que pasan y cómo probarlo a mano.
+5. **Prueba humana.** Tarea T3. Decí en menos de 5 líneas cómo probarlo a mano (comando y qué ver).
+   **PARAR** hasta que la persona dé el OK. No escribas E2E antes. Si no da el OK, corregí y volvé a
+   este paso.
+6. **E2E.** Tarea T4, solo con el OK. Una prueba de punta a punta por historia de usuario, con su ID
+   (`HU-1`). Corrélas.
+7. **Cierre.** Tarea T5. En menos de 8 líneas: criterios e historias que pasan.
 
-Marcá cada tarea `[x]` en `tasks.md` al terminar.
+Marcá cada tarea `[x]` en `tasks.md` al terminar. La T3 la marca la persona (o vos, cuando dice OK).
 
 Si un test falla dos veces por la misma causa, explicá el problema y preguntá.

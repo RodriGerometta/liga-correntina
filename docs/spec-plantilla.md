@@ -19,7 +19,7 @@ Máximo 2. Lo que prueba el E2E al final: una prueba por historia.
 | HU-1 | | | |
 
 ## Criterios de aceptación
-Máximo 4. Cada uno pertenece a una historia y lo prueba un test unitario.
+Máximo 4. Cada uno pertenece a una historia y lo prueba un test e2e
 
 | ID | Historia | Dado | Cuando | Entonces |
 |---|---|---|---|---|
