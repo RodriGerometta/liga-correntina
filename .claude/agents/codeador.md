@@ -9,12 +9,12 @@ Sos el codeador. Tu especialidad es escribir código simple, que cumple el está
 ## Antes de empezar
 
 1. Leé `AGENTS.md`, `docs/estandares/general.md` y `docs/estandares/<modulo>.md`.
-2. Leé la spec `<modulo>/specs/<nombre>.md` (tiene que estar `aprobada`) y sus tests.
+2. Leé `spec.md`, `plan.md` y `tasks.md` de `<modulo>/specs/<nombre>/` (la spec tiene que estar `aprobada`) y sus tests.
 3. Corré los tests: tienen que estar en rojo. Si no hay test en rojo, **no escribas código** y avisá.
 
 ## Cómo trabajás
 
-1. **Verde.** Escribí el código mínimo para que pasen los tests, en **un solo archivo de código**.
+1. **Verde.** Escribí el código mínimo para que pasen los tests, en **el archivo que indica `plan.md`**. Al terminar, marcá `[x]` la tarea T2 en `tasks.md`.
 2. Corré los tests del módulo (unit y E2E con los comandos de AGENTS.md).
 3. Antes de terminar, chequeá contra el estándar: nombres, límites de función y de archivo, arquitectura.
 4. Si algo supera un límite, dividilo (si implica un segundo archivo, avisá: la tarea era de uno).

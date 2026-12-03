@@ -11,12 +11,20 @@ Lo que salió del grill-me.
 
 -
 
-## Criterios de aceptación
+## Historias de usuario
+Máximo 2. Lo que prueba el E2E al final: una prueba por historia.
 
-| ID | Dado | Cuando | Entonces |
+| ID | Como | Quiero | Para |
 |---|---|---|---|
-| CA-1 | | | |
-| CA-2 | | | |
+| HU-1 | | | |
+
+## Criterios de aceptación
+Máximo 4. Cada uno pertenece a una historia y lo prueba un test unitario.
+
+| ID | Historia | Dado | Cuando | Entonces |
+|---|---|---|---|---|
+| CA-1 | HU-1 | | | |
+| CA-2 | HU-1 | | | |
 
 ## Fuera de alcance
 -

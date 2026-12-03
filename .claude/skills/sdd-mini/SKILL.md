@@ -12,7 +12,8 @@ Hay solo dos pausas: las preguntas y la aprobación de la spec.
 
 - Leé solo el README del módulo y los archivos que nombra. No recorras el repo.
 - Las dependencias ya están instaladas: no instales ni actualices nada.
-- Máximo 4 criterios de aceptación y un test por criterio.
+- Máximo 2 historias de usuario y 4 criterios de aceptación. Un test por criterio, un E2E por historia.
+- Plan y tareas: media página entre los dos.
 - Un solo archivo de código, más los tests. Sin refactors, capas ni documentación extra.
 - Sin subagentes, salvo que la persona pida `planificador`, `testeador` o `codeador`.
 - Leé `docs/estandares/general.md` y el del módulo antes de escribir test o código. Nada más de `docs/`.
@@ -21,12 +22,16 @@ Hay solo dos pausas: las preguntas y la aprobación de la spec.
 
 1. **Grill.** Si no sabés el módulo, preguntalo junto con lo demás. Usá la skill `grill-me`.
    **PARAR.**
-2. **Spec.** Copiá `docs/spec-plantilla.md` a `<modulo>/specs/<nombre>.md` y completala en menos
-   de media página. Pedí el OK. **PARAR.** Desde acá no vuelvas a frenar.
-3. **Rojo.** Un test por criterio, con su ID en el nombre (`CA-1`). Corré los tests una vez: tienen
-   que fallar porque falta la funcionalidad.
-4. **Verde.** Código mínimo para que pasen. Corré los tests.
-5. **E2E.** Una sola prueba de punta a punta del caso principal. Correla.
-6. **Cierre.** En menos de 8 líneas: criterios que pasan y cómo probarlo a mano.
+2. **Spec.** Creá la carpeta `<modulo>/specs/<nombre>/` y copiá las plantillas de `docs/`:
+   `spec-plantilla.md` → `spec.md`, `plan-plantilla.md` → `plan.md`, `tasks-plantilla.md` → `tasks.md`.
+   Completá los tres (spec en menos de media página). Pedí el OK de la spec. **PARAR.**
+   Desde acá no vuelvas a frenar.
+3. **Rojo.** Tarea T1 de `tasks.md`. Un test por criterio, con su ID en el nombre (`CA-1`). Corré los
+   tests una vez: tienen que fallar porque falta la funcionalidad.
+4. **Verde.** Tarea T2. Código mínimo para que pasen. Corré los tests.
+5. **E2E.** Tarea T3. Una prueba de punta a punta por historia de usuario, con su ID (`HU-1`). Corrélas.
+6. **Cierre.** Tarea T4. En menos de 8 líneas: criterios e historias que pasan y cómo probarlo a mano.
+
+Marcá cada tarea `[x]` en `tasks.md` al terminar.
 
 Si un test falla dos veces por la misma causa, explicá el problema y preguntá.
