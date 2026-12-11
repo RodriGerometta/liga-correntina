@@ -16,7 +16,7 @@ Stack: React, TypeScript, Vite, Vitest. Además de [general.md](general.md).
 | Props | `camelCase`; handlers `onAlgo` | `onSeleccionar` |
 | E2E | `e2e/<tema>.spec.ts` | `inicio.spec.ts` |
 | Clase CSS | kebab-case | tarjeta-ganador |
-| Test de componente | describe con el nombre del componente | \` |`
+| Test de componente | describe con el nombre del componente | `<ListaEquipos />` |
 
 ## Arquitectura
 
@@ -51,5 +51,6 @@ src/
 - E2E con Playwright en `e2e/`.
 - Comandos: `npm test`, `npm run e2e`.
 
-## Accesibilidad: 
-- "El resultado (ganado / empatado / perdido) se indica con texto, no solo con color" — esto además va a condicionar tu tarjeta de partido, que es justo la tarea de react
+## Accesibilidad
+
+- El resultado (ganado / empatado / perdido) se indica con texto, no solo con color.
