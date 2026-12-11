@@ -22,3 +22,4 @@
 - CA-2 cubre 3 resultados → se implementa con `it.each` (una fila por caso).
 - Los tests existentes (`ListaEquipos`, `inicio.spec.ts`) deben seguir verdes: solo se agrega debajo.
 - Decisión T1: `vite.config.ts` amplió `test.include` a `*.{ts,tsx}` — con solo `.tsx`, `resultado.test.ts` quedaba omitido del runner (tests que no corren sin aviso).
+- Post-revisión: `nombreDe` extraído de `App.tsx` a `src/nombres.ts` con su test — cubre el fallback `?? id` y saca lógica del componente (estándar `react.md`).

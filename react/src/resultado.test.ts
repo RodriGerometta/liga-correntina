@@ -27,4 +27,8 @@ describe('resultadoDe', () => {
   it('devuelve pendiente cuando los goles son null', () => {
     expect(resultadoDe({ ...partido, golesLocal: null, golesVisitante: null })).toBe('pendiente')
   })
+
+  it('devuelve pendiente con goles mixtos', () => {
+    expect(resultadoDe({ ...partido, golesLocal: null, golesVisitante: 2 })).toBe('pendiente')
+  })
 })

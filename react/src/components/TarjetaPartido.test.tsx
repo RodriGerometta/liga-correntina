@@ -56,4 +56,16 @@ describe('TarjetaPartido', () => {
     expect(screen.getByText('vs')).toBeInTheDocument()
     expect(screen.queryByText(/Gana |Empate/)).not.toBeInTheDocument()
   })
+
+  it('empate_no_lleva_la_clase_de_ganador', () => {
+    render(
+      <TarjetaPartido
+        partido={{ ...partido, golesLocal: 1, golesVisitante: 1 }}
+        local={local}
+        visitante={visitante}
+      />,
+    )
+
+    expect(screen.getByText('Empate')).not.toHaveClass('tarjeta-ganador')
+  })
 })
