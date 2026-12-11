@@ -15,6 +15,8 @@ Stack: React, TypeScript, Vite, Vitest. Además de [general.md](general.md).
 | Constantes | `UPPER_SNAKE_CASE` | `MAX_EQUIPOS` |
 | Props | `camelCase`; handlers `onAlgo` | `onSeleccionar` |
 | E2E | `e2e/<tema>.spec.ts` | `inicio.spec.ts` |
+| Clase CSS | kebab-case | tarjeta-ganador |
+| Test de componente | describe con el nombre del componente | \` |`
 
 ## Arquitectura
 
@@ -34,7 +36,7 @@ src/
 
 ## Límites propios
 
-- Componente: máximo 60 líneas de JSX + lógica.
+- Componente: máximo 70 líneas de JSX + lógica.
 - Props: máximo 5. Más → agrupar en un objeto tipado.
 
 ## TypeScript
@@ -48,3 +50,6 @@ src/
 - Vitest + Testing Library. Se busca por rol/label (`getByRole`), no por clase CSS.
 - E2E con Playwright en `e2e/`.
 - Comandos: `npm test`, `npm run e2e`.
+
+## Accesibilidad: 
+- "El resultado (ganado / empatado / perdido) se indica con texto, no solo con color" — esto además va a condicionar tu tarjeta de partido, que es justo la tarea de react

@@ -46,4 +46,5 @@ tests/Liga.Api.Tests/
 - E2E marcado `[Trait("Category", "E2E")]`.
 - Comandos: `dotnet test --filter "Category!=E2E"` y `dotnet test --filter "Category=E2E"`.
 
-## Respuestas: POST válido → 201 / Equipo inexistente → 404 con {"error": ...} / GET sin partidos → 200 con []
+## Respuestas
+- POST válido → 201 / Equipo inexistente → 404 con {"error": ...} / GET sin partidos → 200 con []
