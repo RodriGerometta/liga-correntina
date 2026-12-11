@@ -32,6 +32,8 @@ List<Partido> partidos =
 
 app.MapGet("/equipos", () => equipos);
 
+app.MapPartidos(equipos, partidos);
+
 app.Run();
 
 public record Equipo(string Id, string Nombre);
