@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import { TarjetaPartido } from './TarjetaPartido'
 import type { Partido } from '../types'
@@ -20,9 +20,10 @@ describe('TarjetaPartido', () => {
     render(<TarjetaPartido partido={partido} local={local} visitante={visitante} />)
 
     expect(screen.getByText('Fecha 1')).toBeInTheDocument()
-    expect(screen.getByText(local)).toBeInTheDocument()
-    expect(screen.getByText(visitante)).toBeInTheDocument()
-    expect(screen.getByText('2 - 1')).toBeInTheDocument()
+    const grupo = screen.getByRole('group', { name: 'Marcador' })
+    expect(within(grupo).getByText(local)).toBeInTheDocument()
+    expect(within(grupo).getByText('2 - 1')).toBeInTheDocument()
+    expect(within(grupo).getByText(visitante)).toBeInTheDocument()
   })
 
   it.each([
@@ -38,13 +39,13 @@ describe('TarjetaPartido', () => {
       />,
     )
 
-    expect(screen.getByText(esperado)).toBeInTheDocument()
+    expect(screen.getByText(/Gana|Empate/)).toHaveTextContent(esperado)
   })
 
   it('CA3_marca_la_etiqueta_del_ganador_con_la_clase', () => {
     render(<TarjetaPartido partido={partido} local={local} visitante={visitante} />)
 
-    expect(screen.getByText('Gana Camba Cuá FC')).toHaveClass('tarjeta-ganador')
+    expect(screen.getByText(/Gana/)).toHaveClass('tarjeta-ganador')
   })
 
   it('CA4_muestra_vs_sin_etiqueta_cuando_no_se_jugo', () => {

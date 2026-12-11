@@ -10,3 +10,9 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Implementado: tarjeta de resultado (spec: `specs/tarjeta-partido/`)
+
+- `TarjetaPartido.tsx` muestra fecha, equipos (con espacios), marcador (`vs` si no se jugó) y etiqueta `Gana **{equipo}**` / `Empate` con la clase `tarjeta-ganador`.
+- Lógica pura en `src/resultado.ts` (`resultadoDe`); `App` arma la lista `aria-label="Partidos"`.
+- Probar: `npm test` (unitarios), `npm run e2e` (E2E), `npm run dev` (a mano).

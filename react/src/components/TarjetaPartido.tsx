@@ -11,14 +11,14 @@ export function TarjetaPartido({ partido, local, visitante }: Props) {
   return (
     <article>
       <p>{`Fecha ${partido.fecha}`}</p>
-      <div>
+      <div role="group" aria-label="Marcador" className="tarjeta-equipos">
         <span>{local}</span>
         <strong>{marcador}</strong>
         <span>{visitante}</span>
       </div>
       {resultado !== 'pendiente' && (
         <p className={resultado === 'empate' ? undefined : 'tarjeta-ganador'}>
-          {resultado === 'empate' ? 'Empate' : `Gana ${resultado === 'local' ? local : visitante}`}
+          {resultado === 'empate' ? 'Empate' : <>Gana <strong>{resultado === 'local' ? local : visitante}</strong></>}
         </p>
       )}
     </article>

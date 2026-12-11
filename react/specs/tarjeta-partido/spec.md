@@ -1,7 +1,7 @@
 # Tarjeta de resultado de un partido
 
 **Módulo:** react
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 La portada solo lista los equipos: no se ven los partidos ni quién ganó cada uno.
@@ -14,6 +14,7 @@ La portada solo lista los equipos: no se ven los partidos ni quién ganó cada u
 - Lógica pura en `src/resultado.ts`: `resultadoDe(partido)` → `'local' | 'visitante' | 'empate' | 'pendiente'`, con su test al lado.
 - 1 E2E principal en `e2e/tarjetas.spec.ts` (según `general.md`: "uno solo por tarea").
 - Supuesto: la clase `tarjeta-ganador` solo cuando hay ganador; en empate va solo el texto.
+- Feedback de T3 (prueba humana): nombres y marcador separados con la clase `.tarjeta-equipos` (flex + gap); en la etiqueta, el nombre del ganador va en negrita (`<strong>`).
 
 ## Historias de usuario
 
