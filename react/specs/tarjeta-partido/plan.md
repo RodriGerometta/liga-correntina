@@ -21,3 +21,4 @@
 - JSON inferido por TypeScript: `golesLocal: number | null` ya está en `types.ts`.
 - CA-2 cubre 3 resultados → se implementa con `it.each` (una fila por caso).
 - Los tests existentes (`ListaEquipos`, `inicio.spec.ts`) deben seguir verdes: solo se agrega debajo.
+- Decisión T1: `vite.config.ts` amplió `test.include` a `*.{ts,tsx}` — con solo `.tsx`, `resultado.test.ts` quedaba omitido del runner (tests que no corren sin aviso).

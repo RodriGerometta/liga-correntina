@@ -1,7 +1,7 @@
 # Tarjeta de resultado de un partido
 
 **Módulo:** react
-**Estado:** borrador
+**Estado:** aprobada
 
 ## Problema
 La portada solo lista los equipos: no se ven los partidos ni quién ganó cada uno.
