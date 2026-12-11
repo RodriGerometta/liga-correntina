@@ -8,6 +8,6 @@ Contraste contra `spec.md`, `plan.md`, `tasks.md`, `docs/estandares/general.md` 
 - **T3** ✅ — marcada tras el OK de la persona y antes de escribir el E2E (quedaron en el mismo commit porque la persona commiteó al final del flujo).
 - **tasks.md** — T1-T5 marcadas y coinciden con lo hecho; nota menor: T4 pide "una prueba por historia" y hay 1 E2E combinado (decisión explícita de la spec, acorde al README del módulo).
 - **Casos borde sin test** — `POST` con body mal formado (400 del binding) y `GET` de equipo existente sin partidos → `200 []` (comportamiento definido en el estándar propio, sin test).
-- **Orden-dependencia (hallazgo principal)** — CA1 y CA3 comparten el estado en memoria del mismo `WebApplicationFactory`: si CA1 corre antes que CA3, CA3 falla. Hoy pasan por el orden de ejecución actual; `general.md` exige tests independientes del orden.
+- **Orden-dependencia (hallazgo, corregido y re-verificado)** — CA1 y CA3 comparten el estado en memoria del mismo `WebApplicationFactory`: si CA1 corría antes que CA3, CA3 fallaba (CA1 cargaba un partido de river, el equipo que CA3 verifica exacto). Se independizaron los datos de CA1 (`alvear` vs `curupay`); batería completa re-corrida: 10/10 en verde.
 - **Código solo para pasar tests** — ninguno. **Fuera de alcance** — ninguno (el ruido de `.vs/` era de git, eliminado en `3c2d946`).
 - **Estándares** — cumplidos: DTO `SolicitudCargarPartido`, clase `PartidosEndpointsTests`, métodos `CA1_…`, endpoints ≤ 20 líneas, `Program.cs` solo registra, respuestas 201/404/400/409/200, sin dependencias nuevas.

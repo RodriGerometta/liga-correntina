@@ -16,12 +16,12 @@ public class PartidosEndpointsTests(WebApplicationFactory<Program> factory) : IC
         var cliente = factory.CreateClient();
 
         var respuesta = await cliente.PostAsync("/partidos", Json("""
-            {"id":13,"fecha":4,"local":"river","visitante":"boca","golesLocal":2,"golesVisitante":2}
+            {"id":13,"fecha":4,"local":"alvear","visitante":"curupay","golesLocal":2,"golesVisitante":2}
             """));
 
         Assert.Equal(HttpStatusCode.Created, respuesta.StatusCode);
         var partido = await respuesta.Content.ReadFromJsonAsync<Partido>();
-        Assert.Equal(new Partido(13, 4, "river", "boca", 2, 2), partido);
+        Assert.Equal(new Partido(13, 4, "alvear", "curupay", 2, 2), partido);
     }
 
     [Theory]
