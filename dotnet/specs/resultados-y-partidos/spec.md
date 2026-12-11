@@ -1,7 +1,7 @@
 # Cargar resultado y consultar partidos de un equipo
 
 **Módulo:** dotnet
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 La API solo lista equipos: no se puede cargar el resultado de un partido ni consultar los partidos de un equipo.

@@ -59,4 +59,19 @@ public class PartidosEndpointsTests(WebApplicationFactory<Program> factory) : IC
         Assert.Equal(HttpStatusCode.NotFound, respuesta.StatusCode);
         Assert.Contains("error", await respuesta.Content.ReadAsStringAsync(), StringComparison.OrdinalIgnoreCase);
     }
+
+    [Fact]
+    [Trait("Category", "E2E")]
+    public async Task E2E_carga_un_resultado_y_lo_ve_al_consultar_el_equipo()
+    {
+        var cliente = factory.CreateClient();
+
+        var carga = await cliente.PostAsync("/partidos", Json("""
+            {"id":14,"fecha":4,"local":"sportivo","visitante":"curupay","golesLocal":3,"golesVisitante":0}
+            """));
+        Assert.Equal(HttpStatusCode.Created, carga.StatusCode);
+
+        var partidos = await cliente.GetFromJsonAsync<Partido[]>("/equipos/sportivo/partidos");
+        Assert.Contains(partidos!, p => p.Id == 14);
+    }
 }

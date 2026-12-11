@@ -24,3 +24,10 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `dotnet run --project src/Liga.Api` (puerto 5080)
+
+## Implementado: resultados y partidos (spec: `specs/resultados-y-partidos/`)
+
+- `POST /partidos` → `201` con el partido; `404` si no existe el equipo, `400` si hay goles negativos o fecha ≤ 0, `409` si el id ya existe.
+- `GET /equipos/{id}/partidos` → `200` con los partidos del equipo (local o visitante) en orden de inserción; `404` con `{"error": ...}` si no existe el equipo.
+- Código en `src/Liga.Api/Endpoints/PartidosEndpoints.cs` + DTO `SolicitudCargarPartido.cs` (1 línea de registro en `Program.cs`).
+- Probar: `dotnet test --filter "Category!=E2E"` (unitarios) y `dotnet test --filter "Category=E2E"` (E2E).
