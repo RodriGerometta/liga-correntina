@@ -16,6 +16,8 @@ Stack: ASP.NET Core 10, xUnit. Además de [general.md](general.md).
 | Tests (clase) | `<Tema>Tests` | `EquiposTests` |
 | Tests (método) | `Frase_con_guiones_bajos` con ID | `CA1_devuelve_los_8_equipos` |
 | Rutas | plural, minúscula | `/equipos` |
+| Bodies de request (DTOs) | Solicitud + verbo | SolicitudCargarPartido |
+| Tests de endpoints | <Recurso>EndpointsTests | PartidosEndpointsTests |
 
 ## Arquitectura
 
@@ -35,7 +37,7 @@ tests/Liga.Api.Tests/
 
 ## Límites propios
 
-- Endpoint (lambda o método): máximo 15 líneas.
+- Endpoint (lambda o método): máximo 20 líneas.
 - Clase: máximo 120 líneas.
 
 ## Tests
@@ -43,3 +45,5 @@ tests/Liga.Api.Tests/
 - xUnit + `WebApplicationFactory<Program>`.
 - E2E marcado `[Trait("Category", "E2E")]`.
 - Comandos: `dotnet test --filter "Category!=E2E"` y `dotnet test --filter "Category=E2E"`.
+
+## Respuestas: POST válido → 201 / Equipo inexistente → 404 con {"error": ...} / GET sin partidos → 200 con []
